@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "john@eyelock.io",
+      "password": "demo123",
+      "name": "John Carter",
+      "role": "Admin",
+      "lastLogin": "2026-04-15"
+    },
+    {
+      "id": 2,
+      "username": "sarah",
+      "email": "sarah@eyelock.io",
+      "password": "eye2024",
+      "name": "Sarah Mitchell",
+      "role": "User",
+      "lastLogin": "2026-04-14"
+    },
+    {
+      "id": 3,
+      "username": "testuser",
+      "email": "user@test.com",
+      "password": "pass123",
+      "name": "Test User",
+      "role": "Guest",
+      "lastLogin": "2026-04-16"
+    }
+  ]
+}
